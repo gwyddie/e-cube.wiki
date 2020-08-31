@@ -10,6 +10,5 @@ A e-cube acredita que a inovação tecnológica faz parte do principal interesse
 
 ## Equipe
 
-* Daniel Yoshio Omiya
-
-* Gabriel Gutierrez Pereira
+* Daniel Yoshio Omiya - Engenheiro de Dados e Desenvolvedor de Software
+* Gabriel Gutierrez Pereira - Arquiteto de Soluções Salesforce e Desenvolvedor de Software
