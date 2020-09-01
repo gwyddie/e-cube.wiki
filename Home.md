@@ -1,12 +1,14 @@
 # e-cube
 
-
-A e-cube Corporation é líder mundial em inovação. Fundada em 2020, tem como seu projeto principal o e-reader.
+A e-cube Corporation é líder mundial em inovação. Fundada em 2020, trabalha em diversas frentes para trazer a melhor experiência em leitura.
 
 A empresa está comprometida em fornecer inovações integradas para oferecer excelência e valor aos consumidores em mais de 160 países ao redor do mundo para permitir que os clientes tenham acesso a livros digitais.
 
 A e-cube acredita que a inovação tecnológica faz parte do principal interesse da empresa. Da receita anual da empresa, mais de 10% são investidos em pesquisa e desenvolvimento.
 
+## Projeto
+
+Buscando a melhor experiência em leitura atrelada ao menor custo, a e-cube trabalha em desenvolver uma plataforma de empréstimo de livros virtuais. Assim, incentiva a leitura e facilita seu acesso a milhares de pessoas, ao passo que ajuda escritores independentes publicarem seus livros.
 
 ## Equipe
 
