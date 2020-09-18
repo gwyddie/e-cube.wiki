@@ -14,4 +14,4 @@ Diagrama de caso de uso desenvolvido para o sistema da e-cube.
 * **Marketing** - Efetuar login, Cadastrar promoções e cadastrar cupons de desconto;
 
 
-![Diagrama de Caso de Uso do Sistema e-cube](imgs/diagram-use-cases.JPEG)
+![Diagrama de Caso de Uso do Sistema e-cube](imgs/diagram-use-cases.jpg)
