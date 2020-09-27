@@ -51,7 +51,7 @@
 |               	| 9- Sistema verifica se método de pagamento é boleto bancário, se sim, então sistema aguarda confirmação de pagamento do banco para realizar liberação do e-book e retorna somente o número de protocolo do pedido 	|
 
 
-## Caso de uso – UC-0002 - Finalizar compra
+## Caso de uso – UC-0002 - Registro
 
 | **Complexidade**      | Baixa                                                  |
 |-------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
