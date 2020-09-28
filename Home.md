@@ -17,4 +17,4 @@ Buscando a melhor experiência em leitura atrelada ao menor custo, a e-cube trab
 
 ## Vídeo apresentação
 
-[!(e-Cube Corp. video presentation)[https://img.youtube.com/vi/Cmb7CtEsMVw/0.jpg]](http://www.youtube.com/watch?v=Cmb7CtEsMVw "e-Cube Corporation")
+[![e-Cube Corp. video presentation](https://img.youtube.com/vi/Cmb7CtEsMVw/0.jpg)](http://www.youtube.com/watch?v=Cmb7CtEsMVw "e-Cube Corporation")
