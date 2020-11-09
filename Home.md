@@ -14,3 +14,7 @@ Buscando a melhor experiência em leitura atrelada ao menor custo, a e-cube trab
 
 * Daniel Yoshio Omiya - Engenheiro de Dados e Desenvolvedor de Software
 * Gabriel Gutierrez Pereira - Arquiteto de Soluções Salesforce e Desenvolvedor de Software
+
+## Vídeo apresentação
+
+[![e-Cube Corp. video presentation](https://img.youtube.com/vi/Cmb7CtEsMVw/0.jpg)](http://www.youtube.com/watch?v=Cmb7CtEsMVw "e-Cube Corporation")
