@@ -15,7 +15,7 @@
 |-----------------------|:---------:|
 | **Regras de negócio** | RN1 e RN2 |
 | **Pré-Condições**     | Cliente colocou os livros no carrinho e está na tela de _checkout_ |
-| **Pós-Condições**     | - Liberar _e-book_ se pagamento estiver efetivado corretamente por cartão de crédito; - Aguardar confirmação de pagamento de boleto bancário para liberação do _e-book_. |
+| **Pós-Condições**     | - Liberar _e-book_ se pagamento estiver efetivado corretamente por cartão de crédito <br> - Aguardar confirmação de pagamento de boleto bancário para liberação do _e-book_ |
 
 
 ### Fluxo Principal
