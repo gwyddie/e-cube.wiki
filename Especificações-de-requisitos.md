@@ -3,6 +3,7 @@
 * RN1 - As contas de acesso só serão criadas após a validação do e-mail do solicitante
 * RN2 - O link de validação de e-mail expira em 1 hora
 * RN3 - Solicitações de cancelamento de pedidos somente até 3 dias úteis
+* RN4 - Cliente precisa estar logado para realizar uma compra
 
 
 ## Caso de uso – UC-0001 - Finalizar compra
@@ -17,30 +18,41 @@
 
 ### Fluxo Principal
 
-| Ações do Ator                            	|                         Ações do Sistema                         	|
-|------------------------------------------	|:----------------------------------------------------------------:	|
-| 1- Cliente coloca livros no carrinho     	|           3- Sistema verifica se o cliente está logado           	|
-| 2- Cliente clica em finalizar compra     	| 4-Sistema solicita método de pagamento                           	|
-| 5- Cliente seleciona método de pagamento 	| 6-Sistema valida forma de pagamento                              	|
-|                                          	| 7- Sistema exibe número de protocolo de pedido e libera o e-book 	|
+1- Cliente coloca livros no carrinho
+
+2- Cliente clica em finalizar compra
+
+3- Sistema verifica se o cliente está logado
+
+4- Sistema solicita método de pagamento
+
+5- Cliente seleciona método de pagamento
+
+6-Sistema valida forma de pagamento
+
+7- Sistema exibe número de protocolo de pedido e libera o e-book
 
 ### Fluxos Alternativos
 
-1. Fluxo alternativo Passo 3 - Opção de escolha de login
+1. Fluxo alternativo Passo 3 - Opção de escolha de login - De acordo com a RN4
 
-| Ações do Ator                              	|                            Ações do Sistema                            	|
-|--------------------------------------------	|:----------------------------------------------------------------------:	|
-| 4- Cliente escolhe opção de realizar login 	|           3- Sistema informa que é necessário realizar login           	|
-|                                            	| 5- Sistema valida dados de acesso                                      	|
-|                                            	| 6- Sistema retorna ao fluxo principal 	                                |
+     a. Sistema informa que é necessário realizar login
+
+     b. Cliente escolhe opção de realizar login
+
+     c. Sistema valida dados de acesso, se dados estiverem corretos o sistema retorna ao fluxo principal.
+
 
 2. Fluxo alternativo Passo 3 – Opção de escolha de registrar-se 
 
-| Ações do Ator                         	|                  Ações do Sistema                  	|
-|---------------------------------------	|:--------------------------------------------------:	|
-| 4- Cliente escolhe opção de registrar 	| 3- Sistema informa que é necessário realizar login 	|
-|                                       	| 5- Fluixo segue para o caso de uso UC-0002         	|
-|                                       	| 6- Retorno para o caso de uso principal            	|
+     a. Sistema informa que é necessário realizar login 
+
+     b. Cliente escolhe opção de registrar
+
+     c. Fluxo segue para o caso de uso UC-0002
+
+     d. Retorno para o caso de uso principal
+
 
 3. Fluxo alternativo Passo 7 – Sistema exibe número do protocolo e libera o e-book
 
